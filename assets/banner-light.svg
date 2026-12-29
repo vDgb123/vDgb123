@@ -1,141 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Dang Danh Gia Bao - vDgb123">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="DANG DANH GIA BAO - @vDgb123">
   <defs>
-    <linearGradient id="bgWashL" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#E6F1FC"/>
-      <stop offset="52%" stop-color="#F4F8FD"/>
-      <stop offset="100%" stop-color="#E5F2F8"/>
+    <linearGradient id="monoBgL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F8F9FA"/>
+      <stop offset="100%" stop-color="#F1F3F5"/>
     </linearGradient>
-    <radialGradient id="orbBlueL" cx="16%" cy="18%" r="48%">
-      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.45"/>
-      <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="orbCeruleanL" cx="85%" cy="28%" r="44%">
-      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.22"/>
-      <stop offset="62%" stop-color="#0A84FF" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="orbMintL" cx="62%" cy="94%" r="40%">
-      <stop offset="0%" stop-color="#34D399" stop-opacity="0.24"/>
-      <stop offset="65%" stop-color="#10B981" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="cardFillL" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.78"/>
-      <stop offset="100%" stop-color="#F8FBFF" stop-opacity="0.86"/>
-    </linearGradient>
-    <linearGradient id="badgeGradL" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#2193FF"/>
-      <stop offset="55%" stop-color="#0A84FF"/>
-      <stop offset="100%" stop-color="#0066D1"/>
-    </linearGradient>
-    <linearGradient id="specLineL" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="30%" stop-color="#FFFFFF" stop-opacity="0.95"/>
-      <stop offset="70%" stop-color="#FFFFFF" stop-opacity="0.80"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="waveGradL" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0071E3" stop-opacity="0.45"/>
-      <stop offset="50%" stop-color="#0A84FF" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#059669" stop-opacity="0.82"/>
-    </linearGradient>
-    <clipPath id="cardClipL">
-      <rect x="20" y="18" width="1160" height="284" rx="24"/>
-    </clipPath>
-    <pattern id="techGridL" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#0F172A" stroke-opacity="0.045" stroke-width="1"/>
+    <pattern id="dotGridL" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.9" fill="#0F172A" fill-opacity="0.08"/>
     </pattern>
+    <clipPath id="frameClipL">
+      <rect x="20" y="16" width="1160" height="268" rx="18"/>
+    </clipPath>
   </defs>
 
-  <!-- Canvas matching GitHub Light -->
-  <rect width="1200" height="320" fill="#FFFFFF"/>
+  <!-- GitHub Light Canvas -->
+  <rect width="1200" height="300" fill="#FFFFFF"/>
 
-  <!-- Frosted Glass Card Frame -->
-  <g clip-path="url(#cardClipL)">
-    <rect x="20" y="18" width="1160" height="284" rx="24" fill="url(#bgWashL)"/>
-    <rect x="20" y="18" width="1160" height="284" rx="24" fill="url(#orbBlueL)"/>
-    <rect x="20" y="18" width="1160" height="284" rx="24" fill="url(#orbCeruleanL)"/>
-    <rect x="20" y="18" width="1160" height="284" rx="24" fill="url(#orbMintL)"/>
-    <rect x="20" y="18" width="1160" height="284" rx="24" fill="url(#cardFillL)"/>
-    <rect x="700" y="18" width="480" height="284" fill="url(#techGridL)"/>
+  <g clip-path="url(#frameClipL)">
+    <rect x="20" y="16" width="1160" height="268" rx="18" fill="url(#monoBgL)"/>
+    <rect x="660" y="16" width="520" height="268" fill="url(#dotGridL)"/>
 
-    <!-- Subtle right-side frosted acoustic panel -->
-    <rect x="748" y="54" width="388" height="212" rx="18" fill="#EBF3FC" fill-opacity="0.72" stroke="#0F172A" stroke-opacity="0.09" stroke-width="1"/>
-    <line x1="768" y1="55" x2="1116" y2="55" stroke="url(#specLineL)" stroke-width="1.2"/>
+    <!-- Right-side Celestial Orbital Chart + Minimalist Dragon Constellation -->
+    <g transform="translate(970, 150)">
+      <circle r="108" fill="none" stroke="#1F2328" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="3 7"/>
+      <circle r="86" fill="none" stroke="#1F2328" stroke-opacity="0.16" stroke-width="1"/>
+      <ellipse rx="134" ry="42" transform="rotate(-18)" fill="none" stroke="#1F2328" stroke-opacity="0.22" stroke-width="1"/>
+      <ellipse rx="116" ry="30" transform="rotate(24)" fill="none" stroke="#1F2328" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="4 6"/>
+      <line x1="-122" y1="0" x2="122" y2="0" stroke="#1F2328" stroke-opacity="0.07" stroke-width="1"/>
+      <line x1="0" y1="-118" x2="0" y2="118" stroke="#1F2328" stroke-opacity="0.07" stroke-width="1"/>
 
-    <!-- Status header inside acoustic scope -->
-    <circle cx="776" cy="84" r="4.5" fill="#059669"/>
-    <circle cx="776" cy="84" r="9" fill="#10B981" fill-opacity="0.20"/>
-    <text x="792" y="88" font-family="'Cascadia Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#047857">ACTIVE · 2026</text>
-    <text x="1112" y="88" text-anchor="end" font-family="'Cascadia Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#64748B">48 kHz / 60 FPS</text>
+      <path d="M -78 -34 C -54 -78, 12 -88, 52 -54 C 86 -24, 82 32, 46 62 C 14 88, -42 82, -68 50 C -84 30, -82 2, -62 -10"
+            fill="none" stroke="#111827" stroke-opacity="0.88" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="-78" cy="-34" r="3.4" fill="#111827"/>
+      <circle cx="-42" cy="-66" r="2.2" fill="#374151"/>
+      <circle cx="8" cy="-76" r="2.6" fill="#111827"/>
+      <circle cx="52" cy="-54" r="3.0" fill="#111827"/>
+      <circle cx="78" cy="-8" r="2.2" fill="#374151"/>
+      <circle cx="62" cy="46" r="2.8" fill="#111827"/>
+      <circle cx="12" cy="76" r="2.4" fill="#374151"/>
+      <circle cx="-44" cy="68" r="2.6" fill="#111827"/>
+      <circle cx="-74" cy="24" r="2.0" fill="#6B7280"/>
+      <path d="M -78 -34 L -94 -52 M -78 -34 L -98 -32" stroke="#111827" stroke-opacity="0.88" stroke-width="1.4" stroke-linecap="round"/>
+      <circle cx="118" cy="-72" r="1.4" fill="#111827" fill-opacity="0.65"/>
+      <circle cx="-116" cy="-62" r="1.2" fill="#111827" fill-opacity="0.45"/>
+      <circle cx="132" cy="54" r="1.2" fill="#111827" fill-opacity="0.45"/>
+      <circle cx="-104" cy="78" r="1.5" fill="#111827" fill-opacity="0.40"/>
+      <circle cx="48" cy="-102" r="1.0" fill="#111827" fill-opacity="0.35"/>
 
-    <!-- Baseline & waveform bars -->
-    <line x1="772" y1="168" x2="1112" y2="168" stroke="#94A3B8" stroke-opacity="0.45" stroke-width="1"/>
-    <g fill="url(#waveGradL)">
-      <rect x="780" y="160" width="5" height="16" rx="2.5" opacity="0.45"/>
-      <rect x="793" y="148" width="5" height="40" rx="2.5" opacity="0.60"/>
-      <rect x="806" y="156" width="5" height="24" rx="2.5" opacity="0.50"/>
-      <rect x="819" y="138" width="5" height="60" rx="2.5" opacity="0.72"/>
-      <rect x="832" y="128" width="5" height="80" rx="2.5" opacity="0.88"/>
-      <rect x="845" y="144" width="5" height="48" rx="2.5" opacity="0.70"/>
-      <rect x="858" y="154" width="5" height="28" rx="2.5" opacity="0.55"/>
-      <rect x="871" y="120" width="5" height="96" rx="2.5" opacity="0.95"/>
-      <rect x="884" y="134" width="5" height="68" rx="2.5" opacity="0.82"/>
-      <rect x="897" y="146" width="5" height="44" rx="2.5" opacity="0.66"/>
-      <rect x="910" y="124" width="5" height="88" rx="2.5" opacity="0.92"/>
-      <rect x="923" y="114" width="5" height="108" rx="2.5" opacity="1.0"/>
-      <rect x="936" y="132" width="5" height="72" rx="2.5" opacity="0.86"/>
-      <rect x="949" y="142" width="5" height="52" rx="2.5" opacity="0.76"/>
-      <rect x="962" y="126" width="5" height="84" rx="2.5" opacity="0.90"/>
-      <rect x="975" y="138" width="5" height="60" rx="2.5" opacity="0.80"/>
-      <rect x="988" y="150" width="5" height="36" rx="2.5" opacity="0.64"/>
-      <rect x="1001" y="134" width="5" height="68" rx="2.5" opacity="0.82"/>
-      <rect x="1014" y="146" width="5" height="44" rx="2.5" opacity="0.68"/>
-      <rect x="1027" y="128" width="5" height="80" rx="2.5" opacity="0.88"/>
-      <rect x="1040" y="140" width="5" height="56" rx="2.5" opacity="0.74"/>
-      <rect x="1053" y="152" width="5" height="32" rx="2.5" opacity="0.60"/>
-      <rect x="1066" y="144" width="5" height="48" rx="2.5" opacity="0.72"/>
-      <rect x="1079" y="154" width="5" height="28" rx="2.5" opacity="0.56"/>
-      <rect x="1092" y="158" width="5" height="20" rx="2.5" opacity="0.45"/>
-      <rect x="1105" y="162" width="5" height="12" rx="2.5" opacity="0.38"/>
+      <circle r="24" fill="#FFFFFF" stroke="#1F2328" stroke-opacity="0.30" stroke-width="1"/>
+      <path d="M -10 -6 L -3 0 L -10 6 M 1 6 L 10 6" fill="none" stroke="#111827" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
 
-    <!-- Footer telemetry inside scope -->
-    <text x="774" y="246" font-family="'Cascadia Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#475569">DSP · WEBGL · EXTENSIONS</text>
-    <text x="1112" y="246" text-anchor="end" font-family="'Cascadia Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#0071E3">GMT+7</text>
-
-    <!-- Top inner specular highlight -->
-    <line x1="48" y1="19" x2="1152" y2="19" stroke="url(#specLineL)" stroke-width="1.4"/>
+    <text x="1148" y="48" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#6E7781">SYS // 2026.12</text>
+    <text x="1148" y="262" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" letter-spacing="1.0" fill="#57606A">UTC+7 · VIETNAM</text>
   </g>
 
-  <!-- Hairline outer border -->
-  <rect x="20" y="18" width="1160" height="284" rx="24" fill="none" stroke="#0F172A" stroke-opacity="0.10" stroke-width="1"/>
+  <rect x="20" y="16" width="1160" height="268" rx="18" fill="none" stroke="#D0D7DE" stroke-width="1.2"/>
 
-  <!-- Left Monogram Squircle Badge -->
-  <rect x="64" y="64" width="56" height="56" rx="16" fill="url(#badgeGradL)"/>
-  <rect x="64" y="64" width="56" height="56" rx="16" fill="none" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="1"/>
-  <text x="92" y="100" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF" letter-spacing="-0.5">vD</text>
+  <g font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace">
+    <text x="64" y="84" font-size="14" fill="#57606A">vdgb123@orbit:~$ <tspan fill="#111827">whoami</tspan></text>
+    <rect x="269" y="71" width="8" height="16" fill="#111827"/>
 
-  <!-- Handle & Location -->
-  <text x="138" y="88" font-family="'Cascadia Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="13.5" font-weight="600" fill="#0071E3">@vDgb123</text>
-  <text x="138" y="110" font-family="'Cascadia Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="12" fill="#475569">Vietnam · Local-First Builder</text>
+    <text x="64" y="148" font-size="42" font-weight="700" letter-spacing="1.6" fill="#111827">DANG DANH GIA BAO</text>
 
-  <!-- Display Name -->
-  <text x="64" y="176" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="44" font-weight="700" letter-spacing="-1.0" fill="#0F172A">Dang Danh Gia Bao</text>
+    <line x1="64" y1="170" x2="620" y2="170" stroke="#D0D7DE" stroke-width="1"/>
 
-  <!-- Concise Tagline -->
-  <text x="64" y="212" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="400" fill="#475569">Systems, real-time audio DSP &amp; interactive 3D web engineering.</text>
+    <text x="64" y="198" font-size="14.5" fill="#4B5563">systems · real-time audio dsp · 3d webgl · local-first tools</text>
 
-  <!-- 3 Minimalist Frosted Capability Pills -->
-  <g font-family="'Cascadia Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="12" font-weight="600">
-    <rect x="64" y="236" width="118" height="30" rx="15" fill="#0071E3" fill-opacity="0.10" stroke="#0071E3" stroke-opacity="0.28" stroke-width="1"/>
-    <text x="123" y="255.5" text-anchor="middle" fill="#005EC4">Rust / Win32</text>
+    <g font-size="11.5" font-weight="600" letter-spacing="0.6">
+      <rect x="64" y="224" width="128" height="28" rx="6" fill="#111827" stroke="#111827" stroke-width="1"/>
+      <text x="128" y="242" text-anchor="middle" fill="#FFFFFF">RUST / WIN32</text>
 
-    <rect x="194" y="236" width="108" height="30" rx="15" fill="#0F172A" fill-opacity="0.05" stroke="#0F172A" stroke-opacity="0.12" stroke-width="1"/>
-    <text x="248" y="255.5" text-anchor="middle" fill="#334155">3D WebGL</text>
+      <rect x="202" y="224" width="112" height="28" rx="6" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+      <text x="258" y="242" text-anchor="middle" fill="#1F2328">AUDIO DSP</text>
 
-    <rect x="314" y="236" width="146" height="30" rx="15" fill="#10B981" fill-opacity="0.12" stroke="#059669" stroke-opacity="0.28" stroke-width="1"/>
-    <text x="387" y="255.5" text-anchor="middle" fill="#047857">Local-First Tools</text>
+      <rect x="324" y="224" width="102" height="28" rx="6" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+      <text x="375" y="242" text-anchor="middle" fill="#1F2328">3D WEBGL</text>
+
+      <rect x="436" y="224" width="132" height="28" rx="6" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+      <text x="502" y="242" text-anchor="middle" fill="#1F2328">LOCAL-FIRST</text>
+    </g>
   </g>
 </svg>
