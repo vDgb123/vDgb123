@@ -1,22 +1,23 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="DANG DANH GIA BAO — @vDgb123" src="./assets/banner-dark.svg" width="100%" />
+  <img alt="DANG DANH GIA BAO - @vDgb123" src="./assets/banner-dark.svg" width="100%" />
 </picture>
 
 <br />
 
 ```text
-// builder based in vietnam (utc+7).
-// focused on fast, local-first software with clean monochrome & glass ui,
-// low-latency audio dsp, native rust/win32 tools, and 3d webgl experiences.
+// builder based in vung tau, vietnam (utc+7).
+// crafting interactive web experiences, game engines, ai workflows,
+// creative 2d/3d assets, and fast local-first native software.
 ```
 
 ### `// 01. FEATURED`
 
 | Project | Stack | Notes | Links |
 | :--- | :--- | :--- | :--- |
-| **[valorant-rep](https://github.com/vDgb123/valorant-rep)** | `html5` `webgl` `webrtc` | 1:1 3D tactical FPS in browser — 16 agents, online co-op / 1v1, ranked mode & skins. | [live](https://vdgb123.github.io/valorant-rep/) · [mirror](https://valorant-rep.pages.dev) |
+| **[vdgb123.github.io](https://vdgb123.github.io)** | `3d-canvas` `liquid-glass` `vanilla-js` | Scroll-driven 3D storytelling personal portfolio (Liquid Glass × Cartoon Modern). | [live](https://vdgb123.github.io) · [source](https://github.com/vDgb123/vdgb123.github.io) |
+| **[PopPlay Club VN](https://popplay-club-vn.nguyen-nnt06.chatgpt.site)** | `web` `interactive` `live` | Live web platform & interactive showcase. | [live](https://popplay-club-vn.nguyen-nnt06.chatgpt.site) |
 
 ### `// 02. LOCAL LAB`
 
@@ -29,10 +30,10 @@
 ### `// 03. ENVIRONMENT`
 
 ```yaml
-native:     [Rust, Win32, WASAPI, egui]
-web_3d:     [JavaScript, HTML5, WebGL, WebRTC, Chrome MV3]
-craft:      [low-latency DSP, monochrome & glass minimalism, local-first privacy]
-location:   Vietnam (UTC+7)
+born:       2008-05-18
+hometown:   Vung Tau, Vietnam (UTC+7)
+focus:      [Web, Game Engines, AI, Creative Assets, Rust/DSP]
+contact:    +84 362 927 723
 ```
 
 ---
