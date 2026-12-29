@@ -2,20 +2,20 @@
   <defs>
     <linearGradient id="monoBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#11161F"/>
-      <stop offset="55%" stop-color="#0D121A"/>
-      <stop offset="100%" stop-color="#0A0E14"/>
+      <stop offset="55%" stop-color="#0B0F16"/>
+      <stop offset="100%" stop-color="#070A0F"/>
     </linearGradient>
-    <radialGradient id="lunarGlow" cx="84%" cy="46%" r="36%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.09"/>
-      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.025"/>
+    <radialGradient id="lunarGlow" cx="82%" cy="50%" r="34%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.02"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </radialGradient>
     <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="0.9" fill="#FFFFFF" fill-opacity="0.07"/>
+      <circle cx="1" cy="1" r="0.9" fill="#FFFFFF" fill-opacity="0.06"/>
     </pattern>
     <linearGradient id="hairSpec" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="30%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="30%" stop-color="#FFFFFF" stop-opacity="0.30"/>
       <stop offset="70%" stop-color="#FFFFFF" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
@@ -32,46 +32,33 @@
     <rect x="20" y="16" width="1160" height="268" rx="18" fill="url(#lunarGlow)"/>
     <rect x="660" y="16" width="520" height="268" fill="url(#dotGrid)"/>
 
-    <!-- Right-side Celestial Orbital Chart + Minimalist Dragon Constellation -->
-    <g transform="translate(970, 150)">
-      <!-- Subtle astrolabe ticks -->
-      <circle r="108" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1" stroke-dasharray="3 7"/>
-      <circle r="86" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
-      <ellipse rx="134" ry="42" transform="rotate(-18)" fill="none" stroke="#FFFFFF" stroke-opacity="0.20" stroke-width="1"/>
-      <ellipse rx="116" ry="30" transform="rotate(24)" fill="none" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1" stroke-dasharray="4 6"/>
-      <line x1="-122" y1="0" x2="122" y2="0" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
-      <line x1="0" y1="-118" x2="0" y2="118" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    <!-- Right-side Minimalist Sweeping Dragon Silhouette + 4-Pointed Gemini Sparkle Stars -->
+    <g transform="translate(972, 152)">
+      <!-- Broken orbital ring -->
+      <circle r="102" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="140 28 60 22"/>
+      <ellipse rx="134" ry="38" transform="rotate(-18)" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
 
-      <!-- Minimalist stylized serpentine dragon-constellation spline -->
-      <path d="M -78 -34 C -54 -78, 12 -88, 52 -54 C 86 -24, 82 32, 46 62 C 14 88, -42 82, -68 50 C -84 30, -82 2, -62 -10"
-            fill="none" stroke="#F0F6FC" stroke-opacity="0.82" stroke-width="1.6" stroke-linecap="round"/>
-      <!-- Constellation spine nodes -->
-      <circle cx="-78" cy="-34" r="3.4" fill="#F0F6FC"/>
-      <circle cx="-42" cy="-66" r="2.2" fill="#C9D1D9"/>
-      <circle cx="8" cy="-76" r="2.6" fill="#F0F6FC"/>
-      <circle cx="52" cy="-54" r="3.0" fill="#F0F6FC"/>
-      <circle cx="78" cy="-8" r="2.2" fill="#C9D1D9"/>
-      <circle cx="62" cy="46" r="2.8" fill="#F0F6FC"/>
-      <circle cx="12" cy="76" r="2.4" fill="#C9D1D9"/>
-      <circle cx="-44" cy="68" r="2.6" fill="#F0F6FC"/>
-      <circle cx="-74" cy="24" r="2.0" fill="#8B949E"/>
-      <!-- Dragon crest horns near head (-78, -34) -->
-      <path d="M -78 -34 L -94 -52 M -78 -34 L -98 -32" stroke="#F0F6FC" stroke-opacity="0.85" stroke-width="1.4" stroke-linecap="round"/>
-      <!-- Pinpoint ambient stars -->
-      <circle cx="118" cy="-72" r="1.4" fill="#FFFFFF" fill-opacity="0.72"/>
-      <circle cx="-116" cy="-62" r="1.2" fill="#FFFFFF" fill-opacity="0.50"/>
-      <circle cx="132" cy="54" r="1.2" fill="#FFFFFF" fill-opacity="0.55"/>
-      <circle cx="-104" cy="78" r="1.5" fill="#FFFFFF" fill-opacity="0.45"/>
-      <circle cx="48" cy="-102" r="1.0" fill="#FFFFFF" fill-opacity="0.40"/>
+      <!-- Minimalist Kali-inspired sweeping white dragon silhouette -->
+      <path d="M -78 -62 Q -30 -52 8 -32 Q 10 -24 14 -14 Q 32 -16 48 -10 Q 40 -24 24 -34 Q 46 -28 60 -10 L 54 -8 Q 64 0 74 12 L 66 16 Q 54 10 44 2 Q 34 -8 12 -4 Q -8 0 -8 22 Q -8 44 22 54 Q 52 62 68 86 Q 54 70 32 62 Q 42 76 46 98 Q 34 74 12 60 Q -20 44 -20 18 Q -20 -4 4 -12 Q -26 -18 -58 -12 Q -28 -24 2 -24 Q -32 -32 -74 -34 Q -34 -38 0 -34 Q -36 -46 -78 -62 Z"
+            fill="#F8FAFC" transform="scale(0.96) translate(-4, -12)"/>
 
-      <!-- Minimalist Unix prompt core -->
-      <circle r="24" fill="#0D121A" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
-      <path d="M -10 -6 L -3 0 L -10 6 M 1 6 L 10 6" fill="none" stroke="#F0F6FC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- 4-pointed concave diamond Gemini sparkle stars -->
+      <path d="M -88 -58 Q -84 -44 -70 -40 Q -84 -36 -88 -22 Q -92 -36 -106 -40 Q -92 -44 -88 -58 Z" fill="#FFFFFF"/>
+      <path d="M 86 -72 Q 89 -61 100 -58 Q 89 -55 86 -44 Q 83 -55 72 -58 Q 83 -61 86 -72 Z" fill="#FFFFFF" fill-opacity="0.92"/>
+      <path d="M -92 48 Q -90 56 -82 58 Q -90 60 -92 68 Q -94 60 -102 58 Q -94 56 -92 48 Z" fill="#E2E8F0" fill-opacity="0.88"/>
+      <path d="M 102 36 Q 104 42 110 44 Q 104 46 102 52 Q 100 46 94 44 Q 100 42 102 36 Z" fill="#FFFFFF" fill-opacity="0.80"/>
+      <path d="M 28 -96 Q 29.5 -91 34 -89.5 Q 29.5 -88 28 -83 Q 26.5 -88 22 -89.5 Q 26.5 -91 28 -96 Z" fill="#FFFFFF" fill-opacity="0.72"/>
+
+      <!-- Minimal pinpoint dust stars -->
+      <circle cx="-118" cy="-2" r="1.4" fill="#FFFFFF" fill-opacity="0.65"/>
+      <circle cx="116" cy="-16" r="1.2" fill="#FFFFFF" fill-opacity="0.55"/>
+      <circle cx="-48" cy="84" r="1.3" fill="#FFFFFF" fill-opacity="0.50"/>
+      <circle cx="52" cy="96" r="1.1" fill="#FFFFFF" fill-opacity="0.45"/>
     </g>
 
     <!-- Corner telemetry -->
     <text x="1148" y="48" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#6E7681">SYS // 2026.12</text>
-    <text x="1148" y="262" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" letter-spacing="1.0" fill="#8B949E">UTC+7 · VIETNAM</text>
+    <text x="1148" y="262" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" letter-spacing="1.0" fill="#8B949E">UTC+7 · VUNG TAU, VN</text>
 
     <!-- Crisp top specular line -->
     <line x1="48" y1="17" x2="1152" y2="17" stroke="url(#hairSpec)" stroke-width="1"/>
@@ -89,21 +76,21 @@
 
     <line x1="64" y1="170" x2="620" y2="170" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
 
-    <text x="64" y="198" font-size="14.5" fill="#9CA3AF">systems · real-time audio dsp · 3d webgl · local-first tools</text>
+    <text x="64" y="198" font-size="14.2" fill="#9CA3AF">web · game engines · ai · creative assets · local-first tools</text>
 
     <!-- 4 Ultra-Clean Monochrome Spec Tags -->
     <g font-size="11.5" font-weight="600" letter-spacing="0.6">
-      <rect x="64" y="224" width="128" height="28" rx="6" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
-      <text x="128" y="242" text-anchor="middle" fill="#F0F6FC">RUST / WIN32</text>
+      <rect x="64" y="224" width="76" height="28" rx="6" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+      <text x="102" y="242" text-anchor="middle" fill="#F0F6FC">WEB</text>
 
-      <rect x="202" y="224" width="112" height="28" rx="6" fill="#FFFFFF" fill-opacity="0.03" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
-      <text x="258" y="242" text-anchor="middle" fill="#C9D1D9">AUDIO DSP</text>
+      <rect x="150" y="224" width="128" height="28" rx="6" fill="#FFFFFF" fill-opacity="0.03" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+      <text x="214" y="242" text-anchor="middle" fill="#C9D1D9">GAME ENGINE</text>
 
-      <rect x="324" y="224" width="102" height="28" rx="6" fill="#FFFFFF" fill-opacity="0.03" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
-      <text x="375" y="242" text-anchor="middle" fill="#C9D1D9">3D WEBGL</text>
+      <rect x="288" y="224" width="62" height="28" rx="6" fill="#FFFFFF" fill-opacity="0.03" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+      <text x="319" y="242" text-anchor="middle" fill="#C9D1D9">AI</text>
 
-      <rect x="436" y="224" width="132" height="28" rx="6" fill="#FFFFFF" fill-opacity="0.03" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
-      <text x="502" y="242" text-anchor="middle" fill="#C9D1D9">LOCAL-FIRST</text>
+      <rect x="360" y="224" width="96" height="28" rx="6" fill="#FFFFFF" fill-opacity="0.03" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+      <text x="408" y="242" text-anchor="middle" fill="#C9D1D9">ASSETS</text>
     </g>
   </g>
 </svg>
