@@ -23,7 +23,7 @@
 
 | Build | Stack | Scope |
 | :--- | :--- | :--- |
-| **Nốt Mic** | `rust` `wasapi` `egui` | Real-time Auto-Tune, 9 Voice FX modes, low-latency mixer, soundboard & taskbar tray. |
+| **Not Mic** | `rust` `wasapi` `egui` | Real-time Auto-Tune, 9 Voice FX modes, low-latency mixer, soundboard & taskbar tray. |
 | **ClipHelper** | `rust` `win32` `ocr` | Offline Vietnamese/English screenshot OCR & safe keyboard-typed clipboard utility. |
 | **StreamGlass** | `js` `chrome-mv3` | Local-first HLS/DASH/MP4/MP3 stream engine, ad filtering & security inspection. |
 
